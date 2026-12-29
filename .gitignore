@@ -1,1 +1,14 @@
-node_modules/\n.env\n*.log
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+
+# Local Android SDK paths and generated Gradle output
+/mobile/android/local.properties
+/mobile/android/.gradle/
+/mobile/android/**/build/
+/mobile/android/.cxx/
+/mobile/android/app/.cxx/
+*.jks
+*.keystore

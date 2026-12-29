@@ -55,9 +55,13 @@ cp .env.example .env
 ```env
 PORT=3000
 MONGODB_URI=mongodb://localhost:27017/xia-laoji
-JWT_SECRET=your-super-secret-key-change-this
+JWT_SECRET=
 REDIS_URL=redis://localhost:6379
 ```
+
+邮件验证码使用 SMTP 587 端口和 STARTTLS。在服务端环境变量中设置 `SMTP_USER` 和 `SMTP_PASS`，使用其他邮件服务时设置 `SMTP_HOST`。缺少配置时，邮件发送会失败。不要将授权码写入源码、示例配置或日志。
+
+已公开过的授权码应立即在邮件服务商处撤销，检查发信记录，再将新授权码写入部署平台。删除源码中的旧值不能撤销凭据。
 
 3. 启动 MongoDB
 ```bash
