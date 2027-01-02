@@ -52,4 +52,10 @@ The server mounts [authentication](server/src/routes/auth.ts), [users](server/sr
 
 Run `npm run build` and `npm test -- --ci --runInBand` in `server/`. The [mobile workflow](https://github.com/xuyuanbao666/xia-laoji/actions/workflows/mobile-checks.yml) runs service tests and TypeScript checks.
 
-Use synthetic records in examples and reports. Keep credentials out of the repository. See [security notes](docs/SECURITY.md) for deployment and rotation. The original README declares the MIT license.
+Use synthetic records in examples and reports. Keep credentials out of the repository. See [security notes](docs/SECURITY.md) for deployment and rotation.
+
+## License
+
+The original mobile client code and project documentation use the [MIT License](LICENSE). The original backend code under `server/` retains the [ISC License](server/LICENSE) declared in its [package manifest](server/package.json).
+
+Food datasets, personal meal records and external service content are outside this software grant. Third-party dependencies and Gradle Wrapper retain their own terms.
