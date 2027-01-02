@@ -59,3 +59,5 @@ Use synthetic records in examples and reports. Keep credentials out of the repos
 The original mobile client code and project documentation use the [MIT License](LICENSE). The original backend code under `server/` retains the [ISC License](server/LICENSE) declared in its [package manifest](server/package.json).
 
 Food datasets, personal meal records and external service content are outside this software grant. Third-party dependencies and Gradle Wrapper retain their own terms.
+
+The [third-party notice](mobile/android/app/src/main/assets/THIRD-PARTY-NOTICES.txt) lists Android components, license texts and Gradle Wrapper provenance. New builds include it under `assets/` in the APK. For older builds, keep the notice distributed alongside the release.

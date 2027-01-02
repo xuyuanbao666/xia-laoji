@@ -85,3 +85,5 @@ npm start
 虾牢记的原创移动端代码和项目文档采用 [MIT 许可证](LICENSE)。`server/` 目录的原创后端代码沿用 [ISC 许可证](server/LICENSE)，与 [服务端清单](server/package.json) 一致。
 
 食物数据、个人饮食记录及外部服务内容不在此次软件授权内。第三方依赖和 Gradle Wrapper 保留各自的许可。
+
+Android 安装包的依赖、许可原文和 Gradle Wrapper 来源汇总在 [第三方声明](mobile/android/app/src/main/assets/THIRD-PARTY-NOTICES.txt)。新构建会把此文件放在 APK 的 `assets/` 目录。旧版本请一并取得对应发布页的同名附件。
