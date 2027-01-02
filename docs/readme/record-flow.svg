@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 252" width="1080" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Xia Laoji · Recording a meal</title>
+    <desc id="desc">A mobile meal entry passes through the records API. Daily summaries use the stored records. Bars are illustrative.</desc>
+  <defs>
+    <linearGradient id="base" x2="100%" y2="0">
+    <stop stop-color="#faf6e8"/>
+    <stop offset="1" stop-color="#e3f0e9"/>
+    </linearGradient>
+    <clipPath id="frame">
+    <rect width="1080" height="252" rx="18"/>
+    </clipPath>
+
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="252" fill="url(#base)"/>
+    <text x="47" y="49" fill="#41685a" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="3">XIA LAOJI    /    DATA FLOW</text>
+    <text x="207" y="183" fill="#164c41" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Meal entry</text>
+    <text x="207" y="214" fill="#477168" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" letter-spacing="0">React Native</text>
+    <text x="535" y="183" fill="#164c41" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Records API</text>
+    <text x="535" y="214" fill="#477168" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" letter-spacing="0">Express</text>
+    <text x="863" y="183" fill="#164c41" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Daily totals</text>
+    <text x="863" y="214" fill="#477168" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" letter-spacing="0">MongoDB</text>
+    <path d="M333 104h73m-10 -9l10 9-10 9" fill="none" stroke="#638e81" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M663 104h73m-10 -9l10 9-10 9" fill="none" stroke="#638e81" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M142 95Q147 149 207 149Q265 149 272 95Z" fill="#267662" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M141 94L274 94" fill="none" stroke="#134f4b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <circle cx="179" cy="78" r="13" fill="#dd8257" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="229" cy="73" r="17" fill="#e5a13c" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M201 92Q165 78 195 54Q220 63 201 92M220 91Q231 45 257 63Q256 92 220 91Z" fill="#6d9f63" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="476" y="65" width="119" height="24" rx="5" fill="#246655" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="490" cy="77" r="3" fill="#92dfb9" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M502 77L550 77" fill="none" stroke="#b1ddd0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="476" y="96" width="119" height="24" rx="5" fill="#246655" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="490" cy="108" r="3" fill="#92dfb9" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M502 108L550 108" fill="none" stroke="#b1ddd0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="476" y="127" width="119" height="24" rx="5" fill="#246655" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="490" cy="139" r="3" fill="#92dfb9" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M502 139L550 139" fill="none" stroke="#b1ddd0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="798" y="121" width="13" height="25" rx="3" fill="#378577" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="817" y="105" width="13" height="41" rx="3" fill="#378577" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="836" y="72" width="13" height="74" rx="3" fill="#378577" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="855" y="86" width="13" height="60" rx="3" fill="#378577" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="874" y="99" width="13" height="47" rx="3" fill="#378577" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="893" y="55" width="13" height="91" rx="3" fill="#d07b4f" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="912" y="74" width="13" height="72" rx="3" fill="#378577" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M792 149L935 149" fill="none" stroke="#1c6053" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  </g>
+</svg>
